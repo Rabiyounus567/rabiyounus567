@@ -18,8 +18,9 @@
 ### 🛠️ My Current Skills:
 - HTML  
 - CSS  
-- JavaScript (Basic)  
-- Bootstrap  
+- JavaScript 
+- Bootstrap
+- Firebase
 
 ---
 
